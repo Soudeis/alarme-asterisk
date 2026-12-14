@@ -1,0 +1,5 @@
+.env
+backups/
+asterisk/sounds/*.wav
+!asterisk/sounds/.gitkeep
+asterisk/config/pjsip_users.conf
